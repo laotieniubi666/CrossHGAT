@@ -1,0 +1,11 @@
+{
+  "embedding": 64, "layers": 2, "heads": 8, "edge_dim": 16,
+  "lstm_hidden": 32, "dropout": 0.2, "bridge_cap": 16, "neighbor_cap": 20,
+  "learning_rate": 0.0003, "weight_decay": 0.0001, "gradient_clip": 1.0,
+  "focal_gamma": 2.0, "focal_alpha_grid": [0.25, 0.5, 0.75],
+  "max_epochs": 300, "patience": 30, "target_batch_size": 256,
+  "seeds": [42, 123, 2024, 3407, 5678], "split_ratio": [0.68, 0.12, 0.20],
+  "mode": "full", "semantic": "entity", "task_weighting": "uncertainty",
+  "transaction_loss": "focal", "edge_attributes": true, "temporal": true,
+  "ownership_threshold": 0.05, "control_threshold": 0.5
+}
